@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="前進専用エディタ「Stoic」です。">
     <title>前進専用エディタ - Stoic</title>
     <style>
         body {
@@ -71,7 +72,7 @@
             background: rgba(255, 255, 255, 0.1);
         }
 
-        /* 警告時の背景色変化 */
+        /* 放置30秒以上: 警告用の背景色（10〜29秒は JS でインライン指定） */
         body.warning {
             background-color: #4a0000;
         }
@@ -144,7 +145,7 @@
             }
         });
 
-        // 4. 放置監視
+        // 4. 放置監視（10秒〜背景を徐々に赤み、30秒〜 .warning）
         setInterval(() => {
             const now = Date.now();
             const diff = Math.floor((now - lastInputTime) / 1000);
