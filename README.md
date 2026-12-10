@@ -1,10 +1,14 @@
 # Stoic
 
-ブラウザ上で動く、**前進専用**のテキストエディタです。削除操作を無効にし、書き続けることに集中できるシンプルな執筆環境を提供します。
+前進専用エディタ「Stoic」です。ブラウザ上の単一ページ（`index.html`）で、削除操作を無効にしながら書き続けるためのミニマルな執筆環境を提供します。（GitHub リポジトリの説明文と同趣旨）
 
 ## 公開URL・デモ
 
-- [https://atohsaaa.github.io/stoic/](https://atohsaaa.github.io/stoic/)（GitHub Pages、`main` ブランチのルートから公開）
+| URL | 確認結果 |
+|-----|----------|
+| [https://atohsaaa.github.io/stoic/](https://atohsaaa.github.io/stoic/) | **稼働中**（HTTP 200）。GitHub Pages（`main` / ルート `/`、`status: built`、HTTPS 強制）。配信されている HTML はリポジトリの `index.html` と内容一致 |
+
+このリポジトリの設定上、GitHub の **homepage フィールドは未設定**、Pages の **カスタムドメイン（CNAME）も未設定**です。`workers.dev` 向けの設定や URL はリポジトリ内にありません。作者サイト [https://atohs.me](https://atohs.me) は別サイトとして応答しますが、本アプリの公式公開先としては上記 GitHub Pages のみ確認できています。
 
 ## 主な機能
 
